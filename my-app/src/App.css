@@ -1,0 +1,23 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+
+@font-face {
+  font-family: Alex;
+  src: url("/fonts/Alexandria-Black.ttf") format("trueType");
+  font-weight: bolder;
+}
+@font-face {
+  font-family: Alex;
+  src: url("/fonts/Alexandria-Bold.ttf") format("trueType");
+  font-weight: normal;
+}
+@font-face {
+  font-family: Alex;
+  src: url("/fonts/Alexandria-Light.ttf") format("trueType");
+  font-weight: lighter;
+}
+

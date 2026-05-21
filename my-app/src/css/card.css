@@ -1,0 +1,70 @@
+
+
+.Card {
+    width: 500px;
+    max-height: 600px;
+    border-radius: 10px !important;
+    padding: 20px;
+    overflow: auto !important;
+    background-color: rgb(235, 235, 235) !important;
+}
+
+.Card > h1 {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.CardContainer {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.grid {
+    margin: 20px 10px;
+}
+
+.btnEditDeleteCheak,
+.btnEditDeleteCheak_Delete,
+.btnEditDeleteCheak_chek {
+        transition: 0.2s !important;
+    
+}
+
+
+
+.btnEditDeleteCheak_Delete:hover {
+    background-color: red !important;
+}
+.btnEditDeleteCheak_Delete:hover {
+    padding: 9px;
+}
+
+
+.btnEditDeleteCheak:hover,
+.btnEditDeleteCheak_chek:hover {
+    padding: 9px;
+
+}
+
+.btnEditDeleteCheak:hover {
+    background-color: white !important;
+}
+
+ /* Task Card */
+
+    .TaskCard {
+        background-color: rgb(46, 46, 46) !important;
+        margin: 20px 5px;
+        border-radius: 10px !important;
+        transition: 0.4s !important;
+        color: white !important;
+        
+        
+        }
+        
+
+    /* Task Card */
