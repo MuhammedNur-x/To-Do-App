@@ -11,7 +11,7 @@ The app allows users to add, delete, edit, and mark tasks as completed with a cl
 - Mark tasks as completed
 - Filter tasks (all / completed / uncompleted)
 - Clean and modern UI
-- Fully responsive design
+
 
 
 ## Preview
